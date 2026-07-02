@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+  --brand-accent: 215 100% 50%;
+}
